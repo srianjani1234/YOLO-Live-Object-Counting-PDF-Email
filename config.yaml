@@ -1,0 +1,9 @@
+path: C:/Users/Srianjani/OneDrive/Desktop/Yolo/data  
+train: images/train
+val: images/train   
+
+nc: 2
+names: [Water Bottle,Mobile Phone]
+
+# yolo train data=config.yaml model=yolov8n.pt epochs=1 imgsz=640
+
